@@ -9,7 +9,7 @@ const projects = [
     description:
       "A responsive platform created to support RUGAN's mission of empowering rural girls to become tomorrow's leaders. I contributed to the development of the website, building responsive interfaces and interactive sections.",
     technologies: ["React", "JavaScript", "Tailwind CSS"],
-    image: "/hero.jpg",
+    image: "/Hero.jpg",
     live: "http://rugan.org/",
     github: "https://github.com/Jhenifa/rugan.git",
     featured: true,
@@ -21,7 +21,7 @@ const projects = [
     description:
       "A responsive web application designed for a modern digital experience. The project allowed me to practice building reusable components, responsive layouts, and user-focused interfaces.",
     technologies: ["React", "JavaScript", "Tailwind CSS"],
-    image: "/BigFarma-image.png",
+    image: "/BigFarma-Image.png",
     live: "https://big-farma-frontend-omega.vercel.app/",
     github: "https://github.com/Jhenifa/BigFarma_Frontend.git",
     featured: true,
@@ -54,7 +54,7 @@ const projects = [
       "API",
       "CSS",
     ],
-    image: "/Weather image.png",
+    image: "/weather image.png",
     live: "#",
   },
 
