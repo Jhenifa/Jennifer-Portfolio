@@ -9,7 +9,7 @@ const projects = [
     description:
       "A responsive platform created to support RUGAN's mission of empowering rural girls to become tomorrow's leaders. I contributed to the development of the website, building responsive interfaces and interactive sections.",
     technologies: ["React", "JavaScript", "Tailwind CSS"],
-    image: "/public/hero.jpg",
+    image: "/hero.jpg",
     live: "http://rugan.org/",
     github: "https://github.com/Jhenifa/rugan.git",
     featured: true,
@@ -21,7 +21,7 @@ const projects = [
     description:
       "A responsive web application designed for a modern digital experience. The project allowed me to practice building reusable components, responsive layouts, and user-focused interfaces.",
     technologies: ["React", "JavaScript", "Tailwind CSS"],
-    image: "/public/BigFarma-image.png",
+    image: "/BigFarma-image.png",
     live: "https://big-farma-frontend-omega.vercel.app/",
     github: "https://github.com/Jhenifa/BigFarma_Frontend.git",
     featured: true,
@@ -38,7 +38,7 @@ const projects = [
       "Next.js",
       "CSS",
     ],
-    image: "/public/Todo App.png",
+    image: "/Todo App.png",
     live: "https://todo-application-altschool-exam.vercel.app/",
     github: "https://github.com/Jhenifa/Todo-Application.git",
   },
@@ -54,7 +54,7 @@ const projects = [
       "API",
       "CSS",
     ],
-    image: "/public/Weather image.png",
+    image: "/Weather image.png",
     live: "#",
   },
 
@@ -68,7 +68,7 @@ const projects = [
       "CSS",
       "JavaScript",
     ],
-    image: "/public/quiz app.png",
+    image: "/quiz app.png",
     live: "#",
   },
 
@@ -82,7 +82,7 @@ const projects = [
       "JavaScript",
       "CSS",
     ],
-    image: "/public/Spots-image.png",
+    image: "/Spots-image.png",
     live: "https://altshcool.github.io/Circle-08-Spots-Website-Assignment/",
     github: "https://github.com/Jhenifa/Circle-08-Spots-Website-Assignment.git",
   },
