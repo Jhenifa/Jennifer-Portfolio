@@ -1,16 +1,32 @@
-# React + Vite
+# Jennifer-Portfolio
+  Welcome to my personal portfolio. This portfolio is built with React, to showcase my skills, projects, experience, and journey as a Frontend Developer. It contains all necessary details needed to contact me for future collaboration or opportunities.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Built With
+* React
+* JavaScript
+* Tailwind CSS
+* HTML
 
-Currently, two official plugins are available:
+## Projects
+Some of the projects featured in my portfolio include:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* RUGAN Website
+* BigFarma
+* Todo Application
+* Weather App
+* Quiz App
+* E-Commerce Application
 
-## React Compiler
+## Getting Started
+Clone the repository:
+git clone https://github.com/Jhenifa/your-portfolio-repository.git
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Install the dependencies:
+npm install
 
-## Expanding the ESLint configuration
+Run the development server:
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Contact
+GitHub: https://github.com/Jhenifa
+LinkedIn: https://www.linkedin.com/in/jennifer-ezeugwu/
