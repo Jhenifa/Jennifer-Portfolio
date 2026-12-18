@@ -23,12 +23,6 @@ const skillGroups = [
   },
 ];
 
-const learning = [
-  "Node.js",
-  "Express.js",
-  "MongoDB",
-  "REST APIs",
-];
 
 function Skills() {
   return (
@@ -99,45 +93,6 @@ function Skills() {
 
         </div>
 
-        {/* Currently learning */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          className="mt-5 rounded-2xl border border-lime-400/20 bg-lime-400/[0.03] p-7"
-        >
-          <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-
-            <div>
-              <p className="text-xs uppercase tracking-[0.2em] text-lime-400">
-                Currently Learning
-              </p>
-
-              <h3 className="mt-2 text-lg font-medium">
-                Backend Development
-              </h3>
-
-              <p className="mt-2 max-w-xl text-sm leading-6 text-gray-500">
-                Expanding my knowledge beyond the frontend and
-                learning how to build server-side applications,
-                APIs, and work with databases.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap gap-2">
-              {learning.map((skill) => (
-                <span
-                  key={skill}
-                  className="rounded-full border border-lime-400/20 px-4 py-2 text-sm text-lime-400"
-                >
-                  {skill}
-                </span>
-              ))}
-            </div>
-
-          </div>
-        </motion.div>
 
       </div>
     </section>

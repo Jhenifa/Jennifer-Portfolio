@@ -7,7 +7,7 @@ const projects = [
     title: "RUGAN",
     category: "Featured Project",
     description:
-      "A responsive platform created to support RUGAN's mission of empowering rural girls to become tomorrow's leaders. I contributed to the development of the website, building responsive interfaces and interactive sections.",
+      "RUGAN is a non-governmental organisation dedicated to promoting the well-being, education, and empowerment of rural girls across Nigeria. I contributed to the development of its website as a Frontend Developer, where I worked on building key pages, including the Homepage, Partnership page, and Impact page, among other sections. My responsibilities involved translating designs into responsive and user-friendly interfaces, creating structured layouts, and ensuring a consistent experience across different screen sizes. Through this project, I gained practical experience in collaborative development while contributing to a digital platform that communicates the organisation's mission, initiatives, and impact.",
     technologies: ["React", "JavaScript", "Tailwind CSS"],
     image: "/Hero.jpg",
     live: "http://rugan.org/",
@@ -19,7 +19,7 @@ const projects = [
     title: "BigFarma",
     category: "Featured Project",
     description:
-      "A responsive web application designed for a modern digital experience. The project allowed me to practice building reusable components, responsive layouts, and user-focused interfaces.",
+      "BigFarma is a digital agricultural marketplace developed as a collaborative final project at AltSchool Africa to connect farmers with consumers. I worked with a multidisciplinary team, contributing to the frontend development of the sign-up page, farmer and consumer dashboards, and marketplace. I also applied my Agricultural Extension background to provide insights into farmers' needs and help shape a solution that addresses real challenges in agricultural marketing.",
     technologies: ["React", "JavaScript", "Tailwind CSS"],
     image: "/BigFarma-Image.png",
     live: "https://big-farma-frontend-omega.vercel.app/",
@@ -29,9 +29,9 @@ const projects = [
 
   {
     title: "Todo Application",
-    category: "Frontend Development",
+    category: "Learning Project",
     description:
-      "A task management application built to practice application state, user interactions, and CRUD functionality. The project was later rebuilt with Vue and Next.js to explore different approaches to frontend development.",
+      "Built a To-do application as part of my frontend engineering learning journey at AltSchool Africa, using dummy JSON data to practise application functionality and user interactions. I later recreated the application using Vue.js and Next.js to explore how different frameworks and libraries approach building the same application.",
     technologies: [
       "JavaScript",
       "Vue",
@@ -109,14 +109,14 @@ function Projects() {
 
           <div className="mt-6 max-w-2xl">
             <h2 className="text-4xl font-semibold tracking-tight sm:text-5xl">
-              Things I've{" "}
+              Projects I have{" "}
               <span className="text-lime-400">
                 built.
               </span>
             </h2>
 
             <p className="mt-5 text-base leading-7 text-gray-500">
-              A collection of projects I've built while learning,
+              A collection of projects I have built while learning,
               experimenting, solving problems, and growing as a
               developer.
             </p>

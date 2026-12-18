@@ -18,7 +18,7 @@ function Contact() {
           transition={{ duration: 0.6 }}
         >
           <p className="text-sm uppercase tracking-[0.2em] text-lime-400">
-            04 / Contact
+            05 / Contact
           </p>
 
           <h2 className="mt-8 max-w-4xl text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-8xl">
@@ -29,7 +29,7 @@ function Contact() {
           </h2>
 
           <p className="mt-8 max-w-xl text-base leading-7 text-gray-500">
-            I'm always open to interesting opportunities, collaborations,
+            I am always open to interesting opportunities, collaborations,
             and conversations about technology. If you have a project
             or opportunity in mind, I'd love to hear from you.
           </p>
